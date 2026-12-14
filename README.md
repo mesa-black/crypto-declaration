@@ -7,6 +7,7 @@ retiring classical cryptography it works to, signed with Ed25519 and ML-DSA-65
 over its canonical form (JCS), and bound to the domain by a DNSSEC-signed TXT
 record at `_crypto-declaration.<host>`.
 
+- **Published:** [draft-nadaud-crypto-declaration-00](https://datatracker.ietf.org/doc/draft-nadaud-crypto-declaration/) on the IETF datatracker, 2026-12-14
 - [The draft as text](draft-nadaud-crypto-declaration.txt), [as HTML](draft-nadaud-crypto-declaration.html)
 - The source: [draft-nadaud-crypto-declaration.md](draft-nadaud-crypto-declaration.md) (kramdown-rfc)
 
